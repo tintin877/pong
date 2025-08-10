@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pong - Mouse + Arrow Keys</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="hud">
+      <div class="score">
+        <span id="scoreLeft">0</span>
+        <span class="colon">:</span>
+        <span id="scoreRight">0</span>
+      </div>
+      <div class="help">Move left paddle with mouse or Arrow Up/Down keys</div>
+    </div>
+
+    <canvas id="game" width="800" height="500" tabindex="0" aria-label="Pong game canvas"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

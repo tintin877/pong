@@ -1,0 +1,65 @@
+:root {
+  color-scheme: dark;
+  --fg: #ffffff;
+  --fg-dim: #cccccc;
+  --bg: #0c0f13;
+  --accent: #2dd4bf;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  margin: 0;
+  background: radial-gradient(1000px 700px at 50% 0%, #131823 0%, var(--bg) 60%);
+  color: var(--fg);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+.container {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  gap: 12px;
+  padding: 16px;
+}
+
+.hud {
+  width: 800px;
+  max-width: 95vw;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  user-select: none;
+}
+
+.score {
+  font-size: clamp(20px, 5vw, 32px);
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.score .colon { color: var(--accent); margin: 0 8px; }
+
+.help {
+  font-size: 12px;
+  color: var(--fg-dim);
+  opacity: 0.85;
+}
+
+#game {
+  display: block;
+  background: #0a0e14;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35), inset 0 0 0 1px rgba(255,255,255,0.04);
+  outline: none;
+}
+
+/* Make canvas responsive while keeping its internal resolution */
+@media (max-width: 840px) {
+  #game {
+    width: 95vw;
+    height: calc(95vw * 0.625); /* 800x500 aspect ratio */
+  }
+}
